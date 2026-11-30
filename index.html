@@ -1253,12 +1253,108 @@ button{font-family:inherit;cursor:pointer}
   </a>
 </div>
 
+<style>
+#ov{position:fixed;inset:0;background:rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+#ov.on{opacity:1;pointer-events:auto}
+#cart{position:fixed;top:0;right:0;height:100%;width:min(440px,100%);background:#141210;border-left:1px solid #2A2723;transform:translateX(100%);transition:transform .25s;z-index:50;display:flex;flex-direction:column;font-family:Inter,sans-serif;color:#F2EDE4}
+#cart.on{transform:none}
+#cart h2{margin:0;font:500 30px 'Cormorant Garamond',serif}
+.c-head{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid #2A2723}
+.c-x{background:none;border:none;color:#D8D1C5;font-size:28px;min-width:44px;min-height:44px;cursor:pointer}
+.c-list{flex:1;overflow:auto;padding:8px 24px}
+.c-it{display:flex;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid #2A2723}
+.c-it .nm{flex:1;font-size:14px;line-height:1.35}.c-it .nm small{display:block;color:#A39B8E;font-size:12px;margin-top:2px}
+.q{display:flex;align-items:center;border:1px solid #4A453E;border-radius:2px}
+.q button{background:none;border:none;color:#F2EDE4;width:34px;height:34px;font-size:18px;cursor:pointer}
+.q span{min-width:22px;text-align:center;font-size:14px}
+.c-pr{min-width:84px;text-align:right;font:600 18px 'Cormorant Garamond',serif;color:#C9A45C}
+.c-empty{color:#A39B8E;padding:40px 0;text-align:center;font-size:15px}
+.c-foot{padding:18px 24px 24px;border-top:1px solid #2A2723;display:flex;flex-direction:column;gap:12px}
+.c-tot{display:flex;justify-content:space-between;align-items:baseline;font-size:15px}
+.c-tot b{font:600 30px 'Cormorant Garamond',serif;color:#C9A45C}
+.c-bar{height:4px;background:#2A2723;border-radius:2px;overflow:hidden}.c-bar i{display:block;height:100%;background:#C9A45C;width:0}
+.c-msg{font-size:13px;color:#D8D1C5}
+.c-foot label{font-size:12px;color:#A39B8E;display:flex;flex-direction:column;gap:4px}
+.c-foot input,.c-foot textarea{background:#0E0D0B;border:1px solid #4A453E;color:#F2EDE4;padding:10px;border-radius:2px;font:14px Inter,sans-serif}
+.c-send{min-height:50px;background:#C9A45C;color:#0E0D0B;border:none;border-radius:2px;font:600 15px Inter,sans-serif;cursor:pointer}
+.c-send:disabled{opacity:.4;cursor:default}
+.c-note{font-size:11px;color:#8A8276;line-height:1.4}
+#toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#F2EDE4;color:#1C1B19;padding:12px 18px;border-radius:2px;font:500 14px Inter,sans-serif;opacity:0;transition:all .2s;z-index:60;pointer-events:none}
+#toast.on{opacity:1;transform:translateX(-50%)}
+#age{position:fixed;inset:0;background:#0E0D0B;z-index:100;display:none;align-items:center;justify-content:center;padding:24px;text-align:center;font-family:Inter,sans-serif;color:#F2EDE4}
+#age.on{display:flex}
+#age .bx{max-width:460px;display:flex;flex-direction:column;align-items:center;gap:18px}
+#age h2{margin:0;font:500 38px/1.15 'Cormorant Garamond',serif}
+#age .b{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+#age button{min-height:50px;padding:0 26px;border-radius:2px;font:600 15px Inter,sans-serif;cursor:pointer}
+</style>
+<div id="age" role="dialog" aria-modal="true" aria-labelledby="age-t"><div class="bx">
+<svg width="96" height="96" viewBox="0 0 120 120" aria-hidden="true"><defs><clipPath id="cage"><circle cx="60" cy="60" r="53.30"></circle></clipPath><mask id="mage"><rect x="0" y="0" width="120" height="120" fill="#fff"></rect><polygon points="7,72 10,72 20,62 25.6,66.7 48,34 66.3,60.8 78,48 97.3,68.8 104,63 110.9,72 113,72 113,120 7,120" fill="#000"></polygon></mask></defs><circle cx="60" cy="60" r="54" fill="none" stroke="#C9A45C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></circle><g transform="translate(0 6)"><circle cx="77" cy="41" r="10" fill="none" stroke="#C9A45C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" mask="url(#mage)"></circle><polyline points="10,72 20,62 25.6,66.7 48,34 66.3,60.8 78,48 97.3,68.8 104,63 110.9,72" fill="none" stroke="#C9A45C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></polyline></g><path d="M9.79 78 H110.21" fill="none" stroke="#C9A45C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path><path d="M28 89 Q60 85 92 89" fill="none" stroke="#C9A45C" stroke-width="0.98" stroke-linecap="round"></path><path d="M42 98 Q60 95.5 78 98" fill="none" stroke="#C9A45C" stroke-width="0.98" stroke-linecap="round" opacity="0.7"></path></svg>
+<div style="font:500 22px 'Cormorant Garamond',serif;letter-spacing:.3em">ALTIPLANO</div>
+<h2 id="age-t">¿Eres mayor de 18 años?</h2>
+<p id="age-p" style="margin:0;color:#A39B8E;font-size:14px;line-height:1.6">Para entrar debes ser mayor de edad.</p>
+<div class="b"><button id="age-si" style="background:#C9A45C;border:none;color:#0E0D0B">Sí, soy mayor de 18</button><button id="age-no" style="background:none;border:1px solid #4A453E;color:#F2EDE4">No</button></div>
+<p style="margin:8px 0 0;color:#8A8276;font-size:11px;line-height:1.5">El exceso de alcohol es perjudicial para la salud. Ley 30 de 1986. Prohíbase el expendio de bebidas embriagantes a menores de edad. Ley 124 de 1994.</p>
+</div></div>
+<div id="ov"></div>
+<aside id="cart" aria-label="Tu pedido" aria-hidden="true">
+<div class="c-head"><h2>Tu pedido</h2><button class="c-x" id="c-close" aria-label="Cerrar pedido">×</button></div>
+<div class="c-list" id="c-list"></div>
+<div class="c-foot">
+<div class="c-tot"><span>Total productos</span><b id="c-total">$ 0</b></div>
+<div class="c-bar"><i id="c-bar"></i></div>
+<div class="c-msg" id="c-msg"></div>
+<label>Nombre<input id="c-name" autocomplete="name"></label>
+<label>Barrio o dirección de entrega<input id="c-addr" autocomplete="street-address"></label>
+<label>Notas (opcional)<textarea id="c-notes" rows="2"></textarea></label>
+<button class="c-send" id="c-send">Enviar pedido por WhatsApp</button>
+<div class="c-note">Te confirmamos disponibilidad, total y costo del domicilio por WhatsApp. Venta solo a mayores de 18 años.</div>
+</div></aside>
+<div id="toast"></div>
 <script>
-(function(){var c=0,t=0,items=[];function f(n){return '$ '+String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'.');}
-document.querySelectorAll('.add').forEach(function(b){b.addEventListener('click',function(){var v=+b.dataset.v,q=+b.dataset.q;c+=q;t+=v;items.push(b.dataset.n+(q==2?' (x2 promo)':'')+' - '+f(v));document.getElementById('cnt').textContent=c;document.getElementById('tot').textContent=f(t);});});
-document.getElementById('pedido').addEventListener('click',function(){if(!items.length){location.hash='#catalogo';return;}var msg='Hola Altiplano, quiero hacer este pedido:\n'+items.join('\n')+'\nTotal: '+f(t);window.open('https://wa.me/570000000000?text='+encodeURIComponent(msg),'_blank');});
+(function(){
+var WA='570000000000', FREE=250000, KEY='altiplano_pedido';
+function f(n){return '$ '+String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'.');}
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
+var cart=[];try{cart=JSON.parse(ls(KEY)||'[]')||[];}catch(e){cart=[];}
+var $=function(id){return document.getElementById(id);};
+// edad
+if(ls('altiplano_mayor')!=='1'){$('age').classList.add('on');}
+$('age-si').onclick=function(){ls('altiplano_mayor','1');$('age').classList.remove('on');};
+$('age-no').onclick=function(){$('age-p').textContent='Lo sentimos, esta página es solo para mayores de 18 años.';};
+function save(){ls(KEY,JSON.stringify(cart));}
+function totals(){var t=0,c=0;cart.forEach(function(i){t+=i.v*i.q;c+=i.q*i.u;});return {t:t,c:c};}
+function render(){
+ var x=totals();$('cnt').textContent=x.c;$('tot').textContent=f(x.t);$('c-total').textContent=f(x.t);
+ var L=$('c-list');L.innerHTML='';
+ if(!cart.length){L.innerHTML='<div class="c-empty">Tu pedido está vacío.<br>Agrega productos desde el catálogo.</div>';}
+ cart.forEach(function(i,k){var d=document.createElement('div');d.className='c-it';
+  d.innerHTML='<div class="nm"></div><div class="q"><button aria-label="Quitar uno">−</button><span></span><button aria-label="Agregar uno">+</button></div><div class="c-pr"></div>';
+  d.querySelector('.nm').textContent=i.n;var s=document.createElement('small');s.textContent=(i.u==2?'Promo 2 botellas · ':'')+f(i.v)+(i.u==2?' las 2':' c/u');d.querySelector('.nm').appendChild(s);
+  d.querySelector('.q span').textContent=i.q;d.querySelector('.c-pr').textContent=f(i.v*i.q);
+  var b=d.querySelectorAll('.q button');b[0].onclick=function(){i.q--;if(i.q<=0)cart.splice(k,1);save();render();};b[1].onclick=function(){i.q++;save();render();};
+  L.appendChild(d);});
+ var pct=Math.min(100,x.t/FREE*100);$('c-bar').style.width=pct+'%';
+ $('c-msg').textContent=!x.t?'Domicilio gratis desde '+f(FREE)+' en Bogotá.':(x.t>=FREE?'Tu domicilio es gratis.':'Te faltan '+f(FREE-x.t)+' para el domicilio gratis.');
+ $('c-send').disabled=!cart.length;
+}
+function open(){$('cart').classList.add('on');$('ov').classList.add('on');$('cart').setAttribute('aria-hidden','false');}
+function close(){$('cart').classList.remove('on');$('ov').classList.remove('on');$('cart').setAttribute('aria-hidden','true');}
+var tt;function toast(m){var e=$('toast');e.textContent=m;e.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){e.classList.remove('on');},1800);}
+document.querySelectorAll('.add').forEach(function(b){b.addEventListener('click',function(){
+ var n=b.dataset.n,v=+b.dataset.v,u=+b.dataset.q;var it=cart.filter(function(i){return i.n===n&&i.v===v;})[0];
+ if(it)it.q++;else cart.push({n:n,v:v,u:u,q:1});save();render();toast('Agregado: '+n);});});
+$('pedido').addEventListener('click',open);$('c-close').onclick=close;$('ov').onclick=close;
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+$('c-send').onclick=function(){
+ var x=totals(),lines=cart.map(function(i){return '• '+i.q+' x '+i.n+(i.u==2?' (promo 2 botellas)':'')+' — '+f(i.v*i.q);});
+ var msg='Hola Altiplano, quiero hacer este pedido:\n\n'+lines.join('\n')+'\n\nTotal productos: '+f(x.t)+'\n'+(x.t>=FREE?'Domicilio: gratis':'Domicilio: por confirmar según la zona')+
+ ($('c-name').value?'\nNombre: '+$('c-name').value:'')+($('c-addr').value?'\nEntrega: '+$('c-addr').value:'')+($('c-notes').value?'\nNotas: '+$('c-notes').value:'');
+ window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank');};
 document.querySelectorAll('.chip').forEach(function(ch){ch.addEventListener('click',function(){var n=ch.dataset.chip;document.querySelectorAll('.chip').forEach(function(o){var on=o===ch;o.style.background=on?'#C9A45C':'transparent';o.style.color=on?'#0E0D0B':'#D8D1C5';o.style.borderColor=on?'#C9A45C':'#4A453E';});document.querySelectorAll('[data-cat]').forEach(function(s){s.style.display=(n==='Todos'||s.dataset.cat===n)?'':'none';});});});
+render();
 })();
 </script>
+
 </body>
 </html>
