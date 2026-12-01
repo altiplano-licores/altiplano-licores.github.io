@@ -81,8 +81,12 @@ section.s{padding:88px 0}
 .step a{margin-top:auto;font-weight:600;color:#C4552D;text-decoration:none}
 .final{background:#1E4A3A;color:#F7F1E6;border-radius:32px;padding:56px 40px;text-align:center;position:relative;overflow:hidden}
 .final h2{font-size:clamp(34px,4.5vw,56px)}.final p{color:#CFE0D3;font-size:18px;margin:14px 0 0}
-.ig{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:28px}
-.ig div{aspect-ratio:1;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:13px;color:#5C574E}
+.ig{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px;max-width:900px}
+.ig-ph{display:block;animation:igp 1.2s ease-in-out infinite alternate}@keyframes igp{to{opacity:.55}}
+.ig a{position:relative;display:block;aspect-ratio:1;border-radius:18px;overflow:hidden;background:#F3EADB}.ig a img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.ig a:hover img{transform:scale(1.05)}.ig .cap{position:absolute;inset:auto 0 0 0;padding:28px 14px 12px;background:linear-gradient(transparent,rgba(27,26,23,.75));color:#fff;font-size:13px;line-height:1.35;opacity:0;transition:opacity .25s}
+.ig a:hover .cap,.ig a:focus .cap{opacity:1}@media (max-width:640px){.ig{gap:8px}.ig a{border-radius:12px}.ig .cap{display:none}}
+.ig-old{aspect-ratio:1;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:13px;color:#5C574E}
 footer{background:#163A2D;color:#CFE0D3;margin-top:88px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;padding-top:48px;padding-bottom:28px}
 footer a{color:#E2A63B}
@@ -185,7 +189,7 @@ footer a{color:#E2A63B}
 </div></section>
 <section class="s" id="instagram" style="padding-top:0"><div class="wrap">
 <div class="eyebrow">Síguenos</div><h2 class="st">@altiplano.licores</h2><p class="sd">Promociones, novedades y recomendaciones cada semana.</p>
-<div class="ig"><div style="background:#E6EEE0">Publicación 1</div><div style="background:#F6E2D3">Publicación 2</div><div style="background:#F4EBCF">Publicación 3</div><div style="background:#E2ECEA">Publicación 4</div><div style="background:#E6EEE0">Publicación 5</div><div style="background:#F6E2D3">Publicación 6</div></div>
+<div class="ig" id="ig-feed" aria-live="polite"><a class="ig-ph" href="https://instagram.com/altiplano.licores" style="background:#E6EEE0"></a><a class="ig-ph" href="https://instagram.com/altiplano.licores" style="background:#F6E2D3"></a><a class="ig-ph" href="https://instagram.com/altiplano.licores" style="background:#F4EBCF"></a></div>
 <div class="ctas" style="justify-content:flex-start"><a class="btn btn-ghost" href="https://instagram.com/altiplano.licores">Seguir en Instagram →</a></div>
 </div></section>
 <section style="padding:0 0 0"><div class="wrap"><div class="final">
@@ -194,7 +198,7 @@ footer a{color:#E2A63B}
 </div></div></section>
 <footer><div class="wrap">
 <div style="display:flex;gap:14px;align-items:center"><svg width="46" height="46" viewBox="0 0 120 120" aria-hidden="true"><defs><mask id="sv2f"><rect width="120" height="120" fill="#fff"/><polygon points="7,72 10,72 20,62 25.6,66.7 48,34 66.3,60.8 78,48 97.3,68.8 104,63 110.9,72 113,72 113,120 7,120" fill="#000"/></mask></defs><g transform="translate(0 6)"><circle cx="77" cy="41" r="10" fill="#E2A63B" mask="url(#sv2f)"/></g><defs><clipPath id="cv2f"><circle cx="60" cy="60" r="52.70"></circle></clipPath><mask id="mv2f"><rect x="0" y="0" width="120" height="120" fill="#fff"></rect><polygon points="7,72 10,72 20,62 25.6,66.7 48,34 66.3,60.8 78,48 97.3,68.8 104,63 110.9,72 113,72 113,120 7,120" fill="#000"></polygon></mask></defs><circle cx="60" cy="60" r="54" fill="none" stroke="#F7F1E6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></circle><g transform="translate(0 6)"><circle cx="77" cy="41" r="10" fill="none" stroke="#F7F1E6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" mask="url(#mv2f)"></circle><polyline points="10,72 20,62 25.6,66.7 48,34 66.3,60.8 78,48 97.3,68.8 104,63 110.9,72" fill="none" stroke="#F7F1E6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></polyline></g><path d="M10.39 78 H109.61" fill="none" stroke="#F7F1E6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M28 89 Q60 85 92 89" fill="none" stroke="#F7F1E6" stroke-width="1.82" stroke-linecap="round"></path><path d="M42 98 Q60 95.5 78 98" fill="none" stroke="#F7F1E6" stroke-width="1.82" stroke-linecap="round" opacity="0.7"></path></svg><div><b style="font:700 20px Fraunces,serif;letter-spacing:.14em;color:#F7F1E6">ALTIPLANO</b><div style="font-size:13px">Licores · Bogotá, Colombia</div></div></div>
-<div style="display:flex;flex-direction:column;gap:6px;font-size:14px"><span>Pedidos por encargo vía WhatsApp</span><span>Encargamos referencias fuera del catálogo</span><a href="https://wa.me/573334025445?text=Hola%20Altiplano">WhatsApp: +57 333 402 5445</a><a href="catalogo-altiplano.pdf?v=202612011649" download="Catalogo_Altiplano.pdf">Descargar catálogo (PDF)</a></div>
+<div style="display:flex;flex-direction:column;gap:6px;font-size:14px"><span>Pedidos por encargo vía WhatsApp</span><span>Encargamos referencias fuera del catálogo</span><a href="https://wa.me/573334025445?text=Hola%20Altiplano">WhatsApp: +57 333 402 5445</a><a href="catalogo-altiplano.pdf?v=202612011730" download="Catalogo_Altiplano.pdf">Descargar catálogo (PDF)</a></div>
 </div><div class="legal">El exceso de alcohol es perjudicial para la salud. Ley 30 de 1986. · Prohíbase el expendio de bebidas embriagantes a menores de edad. Ley 124 de 1994. · El consumo de alcohol durante el embarazo puede causar daños al bebé. · Venta exclusiva para mayores de 18 años.</div></footer>
 <a class="wa" href="https://wa.me/573334025445?text=Hola%20Altiplano" aria-label="Escríbenos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z" fill="none" stroke="#fff" stroke-width="1.9" stroke-linejoin="round"/></svg></a>
 <div id="pv" aria-hidden="true"><div class="pv-bg" data-pvclose></div><div class="pv-box" role="dialog" aria-modal="true" aria-labelledby="pv-n">
@@ -284,4 +288,7 @@ document.querySelectorAll('.pv-open').forEach(function(x){x.addEventListener('cl
 document.querySelectorAll('[data-pvclose]').forEach(function(x){x.addEventListener('click',closePv)});document.addEventListener('keydown',function(e){if(e.key==='Escape')closePv()});
 el('pv-m').onclick=function(){if(q>1){q--;upd()}};el('pv-pl').onclick=function(){q++;upd()};
 el('pv-add').addEventListener('click',function(){var b=this;setTimeout(function(){b.textContent='✓ Agregado al pedido';setTimeout(closePv,650)},0)});
-})();</script></body></html>
+})();</script><script>(function(){var box=document.getElementById('ig-feed');if(!box)return;
+fetch('https://feeds.behold.so/70QVvgVHHM3r51My7YjM').then(function(r){return r.json()}).then(function(j){var ps=(j.posts||[]).filter(function(p){return p.visibility!=='hidden'}).slice(0,6);if(!ps.length)return;box.innerHTML='';
+ps.forEach(function(p){var a=document.createElement('a');a.href=p.permalink;a.target='_blank';a.rel='noopener';var t=(p.prunedCaption||p.caption||'').split('\n')[0];a.setAttribute('aria-label','Ver en Instagram: '+t);
+var im=document.createElement('img');im.loading='lazy';im.alt=t;im.src=(p.sizes&&p.sizes.medium&&p.sizes.medium.mediaUrl)||p.mediaUrl;a.appendChild(im);var c=document.createElement('span');c.className='cap';c.textContent=t;a.appendChild(c);box.appendChild(a)})}).catch(function(){})})();</script></body></html>
