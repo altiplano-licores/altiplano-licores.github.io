@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "moneda": "COP, IVA incluido",
  "whatsapp": "+57 333 402 5445",
  "pagina": "https://altiplano-licores.github.io",
@@ -337,7 +337,7 @@
    "categoria": "Aguardiente",
    "producto": "Néctar Rojo",
    "presentacion": "2 L",
-   "precio": 114000,
+   "precio": 103000,
    "foto": "https://altiplano-licores.github.io/ig/fotos/47.jpg"
   },
   {
@@ -353,8 +353,16 @@
    "categoria": "Aguardiente",
    "producto": "Néctar Verde",
    "presentacion": "750 ml",
-   "precio": 43000,
+   "precio": 42000,
    "foto": "https://altiplano-licores.github.io/ig/fotos/49.jpg"
+  },
+  {
+   "numero": 99,
+   "categoria": "Aguardiente",
+   "producto": "Néctar Rojo",
+   "presentacion": "750 ml",
+   "precio": 45000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/99.jpg"
   },
   {
    "numero": 50,
