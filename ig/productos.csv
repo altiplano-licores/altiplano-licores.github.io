@@ -15,27 +15,27 @@ numero,categoria,producto,presentacion,precio,precio_2,promo,alcohol,edicion_lim
 14,Whisky,Johnnie Walker Red Label,1 L,85000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/14.jpg
 15,Whisky,Johnnie Walker Red Label,700 ml,70000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/15.jpg
 16,Whisky,Grant's (rojo),1 L,100000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/16.jpg
-17,Tequila,1800 Reposado,750 ml,220000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/17.jpg
+17,Tequila,1800 Reposado,750 ml,220000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/17.jpg
 18,Tequila,Don Julio 70 (tapa negra),700 ml,400000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/18.jpg
 19,Tequila,Don Julio Reposado,700 ml,292000,,,38%,,Disponible,https://altiplano-licores.github.io/ig/fotos/19.jpg
 20,Tequila,Don Julio Blanco,375 ml,130000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/20.jpg
-21,Tequila,Herradura,700 ml,183000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/21.jpg
-22,Tequila,Patrón Reposado,700 ml,264000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/22.jpg
+21,Tequila,Herradura,700 ml,183000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/21.jpg
+22,Tequila,Patrón Reposado,700 ml,264000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/22.jpg
 23,Tequila,José Cuervo Tradicional Reposado,750 ml,108000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/23.jpg
 24,Tequila,El Jimador Cristalino,700 ml,190000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/24.jpg
 25,Tequila,El Jimador Reposado,700 ml,105000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/25.jpg
 26,Tequila,Olmeca Silver,700 ml,100000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/26.jpg
 27,Ron,Ron Viejo de Caldas Oscuro,700 ml,53000,,,35%,La lata es de edición limitada: hay pocas unidades y está sujeta a disponibilidad. Te confirmamos por WhatsApp si tu botella viene con lata.,Disponible,https://altiplano-licores.github.io/ig/fotos/27.jpg
-28,Ron,Ron Viejo de Caldas Tradicional,750 ml,56000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/28.jpg
-29,Ron,Ron Viejo de Caldas Esencial,750 ml,43000,,,,"Algunas botellas vienen en estuche de edición limitada, hasta agotar existencias. Si lo quieres con estuche, escríbelo en las notas del pedido y te confirmamos por WhatsApp.",Disponible,https://altiplano-licores.github.io/ig/fotos/29.jpg
+28,Ron,Ron Viejo de Caldas Tradicional,750 ml,56000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/28.jpg
+29,Ron,Ron Viejo de Caldas Esencial,750 ml,43000,,,29%,"Algunas botellas vienen en estuche de edición limitada, hasta agotar existencias. Si lo quieres con estuche, escríbelo en las notas del pedido y te confirmamos por WhatsApp.",Disponible,https://altiplano-licores.github.io/ig/fotos/29.jpg
 30,Ron,Bacardí Añejo,700 ml,58000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/30.jpg
 31,Ron,Bacardí Carta Blanca,700 ml,58000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/31.jpg
 32,Ron,Bacardí Mandarina,700 ml,55000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/32.jpg
 33,Ron,Bacardí Limón,700 ml,45000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/33.jpg
-34,Ron,Bacardí Bahama,750 ml,55000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/34.jpg
-35,Ron,Bacardí Hurricane,750 ml,55000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/35.jpg
-36,Ron,Bacardí Zombie,750 ml,55000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/36.jpg
-37,Ron,Bacardí Mojito,750 ml,55000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/37.jpg
+34,Ron,Bacardí Bahama,750 ml,55000,,,"12,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/34.jpg
+35,Ron,Bacardí Hurricane,750 ml,55000,,,"12,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/35.jpg
+36,Ron,Bacardí Zombie,750 ml,55000,,,"12,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/36.jpg
+37,Ron,Bacardí Mojito,750 ml,55000,,,"12,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/37.jpg
 38,Vodka,Absolut Vodka,700 ml,83000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/38.jpg
 39,Vodka,Absolut Vodka,350 ml,59000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/39.jpg
 40,Vodka,Skyy Vodka,750 ml,96000,,,40%,El estuche es de edición limitada: hay pocas unidades y está sujeto a disponibilidad. Te confirmamos por WhatsApp si tu botella viene con estuche.,Disponible,https://altiplano-licores.github.io/ig/fotos/40.jpg
@@ -62,31 +62,31 @@ numero,categoria,producto,presentacion,precio,precio_2,promo,alcohol,edicion_lim
 44,Licores y cremas,Baileys,1 L,108000,,,17%,,Disponible,https://altiplano-licores.github.io/ig/fotos/44.jpg
 45,Licores y cremas,Baileys,700 ml,81000,,,17%,,Disponible,https://altiplano-licores.github.io/ig/fotos/45.jpg
 46,Licores y cremas,Baileys,375 ml,50000,,,17%,,Disponible,https://altiplano-licores.github.io/ig/fotos/46.jpg
-64,Vino,JP. Chenet Rosé,750 ml,66000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/64.jpg
-65,Vino,JP. Chenet Blanco,750 ml,66000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/65.jpg
-66,Vino,Casillero del Diablo Cabernet Sauvignon,750 ml,80000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/66.jpg
-67,Vino,Casillero del Diablo Carmenere,750 ml,80000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/67.jpg
-68,Vino,Casillero del Diablo Malbec,750 ml,80000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/68.jpg
-69,Vino,Casillero del Diablo Merlot,750 ml,80000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/69.jpg
-70,Vino,Casillero del Diablo Sauvignon Blanc,750 ml,80000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/70.jpg
-71,Vino,Gato Negro Cabernet Sauvignon,750 ml,53000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/71.jpg
-72,Vino,Gato Negro Merlot,750 ml,42000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/72.jpg
-73,Vino,Gato Negro Carmenere,750 ml,53000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/73.jpg
-74,Vino,Gato Negro Malbec,750 ml,53000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/74.jpg
-75,Vino,Gato Negro Semi-sweet Red,750 ml,49000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/75.jpg
-76,Vino,Gato Negro Tinto Dulce,750 ml,37000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/76.jpg
-77,Vino,Gato Negro Blanco Dulce,750 ml,37000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/77.jpg
-78,Vino,Gato Negro Rosé Dulce,750 ml,37000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/78.jpg
-79,Vino,Gato Negro Rosé,750 ml,53000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/79.jpg
-80,Vino,Finca Las Moras,750 ml,46000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/80.jpg
-81,Vino,Frontera Cabernet Sauvignon,750 ml,41000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/81.jpg
-82,Vino,Frontera Carmenere,750 ml,41000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/82.jpg
-83,Vino,Frontera Malbec,750 ml,41000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/83.jpg
-84,Vino,Frontera Merlot,750 ml,41000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/84.jpg
-85,Vino,Frontera Sauvignon Blanc,750 ml,41000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/85.jpg
-86,Vino,Frontera Pedro Jiménez,750 ml,45000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/86.jpg
+64,Vino,JP. Chenet Rosé,750 ml,66000,,,12%,,Disponible,https://altiplano-licores.github.io/ig/fotos/64.jpg
+65,Vino,JP. Chenet Blanco,750 ml,66000,,,12%,,Disponible,https://altiplano-licores.github.io/ig/fotos/65.jpg
+66,Vino,Casillero del Diablo Cabernet Sauvignon,750 ml,80000,,,"13,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/66.jpg
+67,Vino,Casillero del Diablo Carmenere,750 ml,80000,,,"13,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/67.jpg
+68,Vino,Casillero del Diablo Malbec,750 ml,80000,,,"13,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/68.jpg
+69,Vino,Casillero del Diablo Merlot,750 ml,80000,,,"13,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/69.jpg
+70,Vino,Casillero del Diablo Sauvignon Blanc,750 ml,80000,,,13%,,Disponible,https://altiplano-licores.github.io/ig/fotos/70.jpg
+71,Vino,Gato Negro Cabernet Sauvignon,750 ml,53000,,,"13,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/71.jpg
+72,Vino,Gato Negro Merlot,750 ml,42000,,,"13,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/72.jpg
+73,Vino,Gato Negro Carmenere,750 ml,53000,,,"13,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/73.jpg
+74,Vino,Gato Negro Malbec,750 ml,53000,,,"13,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/74.jpg
+75,Vino,Gato Negro Semi-sweet Red,750 ml,49000,,,12%,,Disponible,https://altiplano-licores.github.io/ig/fotos/75.jpg
+76,Vino,Gato Negro Tinto Dulce,750 ml,37000,,,9%,,Disponible,https://altiplano-licores.github.io/ig/fotos/76.jpg
+77,Vino,Gato Negro Blanco Dulce,750 ml,37000,,,8%,,Disponible,https://altiplano-licores.github.io/ig/fotos/77.jpg
+78,Vino,Gato Negro Rosé Dulce,750 ml,37000,,,8%,,Disponible,https://altiplano-licores.github.io/ig/fotos/78.jpg
+79,Vino,Gato Negro Rosé,750 ml,53000,,,"12,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/79.jpg
+80,Vino,Finca Las Moras,750 ml,46000,,,"13,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/80.jpg
+81,Vino,Frontera Cabernet Sauvignon,750 ml,41000,,,13%,,Disponible,https://altiplano-licores.github.io/ig/fotos/81.jpg
+82,Vino,Frontera Carmenere,750 ml,41000,,,13%,,Disponible,https://altiplano-licores.github.io/ig/fotos/82.jpg
+83,Vino,Frontera Malbec,750 ml,41000,,,13%,,Disponible,https://altiplano-licores.github.io/ig/fotos/83.jpg
+84,Vino,Frontera Merlot,750 ml,41000,,,13%,,Disponible,https://altiplano-licores.github.io/ig/fotos/84.jpg
+85,Vino,Frontera Sauvignon Blanc,750 ml,41000,,,12%,,Disponible,https://altiplano-licores.github.io/ig/fotos/85.jpg
+86,Vino,Frontera Pedro Jiménez,750 ml,45000,,,"12,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/86.jpg
 87,Cerveza,Águila,Caja x 24 · 330 ml,84000,,,4%,,Disponible,https://altiplano-licores.github.io/ig/fotos/87.jpg
-88,Cerveza,Kaufmann,Caja x 24 · 310 ml,39000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/88.jpg
+88,Cerveza,Kaufmann,Caja x 24 · 310 ml,39000,,,"4,2%",,Disponible,https://altiplano-licores.github.io/ig/fotos/88.jpg
 89,Cerveza,Coronita,Caja x 24 · 210 ml,80000,,,"4,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/89.jpg
 90,Cerveza,Corona,Caja x 24 · 269 ml,84000,,,"4,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/90.jpg
 91,Cerveza,Redd's,Caja x 24 · 269 ml,81000,,,"4,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/91.jpg

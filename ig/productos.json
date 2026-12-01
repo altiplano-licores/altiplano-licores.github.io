@@ -187,7 +187,7 @@
    "producto": "1800 Reposado",
    "presentacion": "750 ml",
    "precio": 220000,
-   "alcohol": "",
+   "alcohol": "40%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/17.jpg"
@@ -231,7 +231,7 @@
    "producto": "Herradura",
    "presentacion": "700 ml",
    "precio": 183000,
-   "alcohol": "",
+   "alcohol": "40%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/21.jpg"
@@ -242,7 +242,7 @@
    "producto": "Patrón Reposado",
    "presentacion": "700 ml",
    "precio": 264000,
-   "alcohol": "",
+   "alcohol": "40%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/22.jpg"
@@ -308,7 +308,7 @@
    "producto": "Ron Viejo de Caldas Tradicional",
    "presentacion": "750 ml",
    "precio": 56000,
-   "alcohol": "",
+   "alcohol": "35%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/28.jpg"
@@ -319,7 +319,7 @@
    "producto": "Ron Viejo de Caldas Esencial",
    "presentacion": "750 ml",
    "precio": 43000,
-   "alcohol": "",
+   "alcohol": "29%",
    "edicion_limitada": "Algunas botellas vienen en estuche de edición limitada, hasta agotar existencias. Si lo quieres con estuche, escríbelo en las notas del pedido y te confirmamos por WhatsApp.",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/29.jpg"
@@ -374,7 +374,7 @@
    "producto": "Bacardí Bahama",
    "presentacion": "750 ml",
    "precio": 55000,
-   "alcohol": "",
+   "alcohol": "12,5%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/34.jpg"
@@ -385,7 +385,7 @@
    "producto": "Bacardí Hurricane",
    "presentacion": "750 ml",
    "precio": 55000,
-   "alcohol": "",
+   "alcohol": "12,5%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/35.jpg"
@@ -396,7 +396,7 @@
    "producto": "Bacardí Zombie",
    "presentacion": "750 ml",
    "precio": 55000,
-   "alcohol": "",
+   "alcohol": "12,5%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/36.jpg"
@@ -407,7 +407,7 @@
    "producto": "Bacardí Mojito",
    "presentacion": "750 ml",
    "precio": 55000,
-   "alcohol": "",
+   "alcohol": "12,5%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/37.jpg"
@@ -708,7 +708,7 @@
    "producto": "JP. Chenet Rosé",
    "presentacion": "750 ml",
    "precio": 66000,
-   "alcohol": "",
+   "alcohol": "12%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/64.jpg"
@@ -719,7 +719,7 @@
    "producto": "JP. Chenet Blanco",
    "presentacion": "750 ml",
    "precio": 66000,
-   "alcohol": "",
+   "alcohol": "12%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/65.jpg"
@@ -730,7 +730,7 @@
    "producto": "Casillero del Diablo Cabernet Sauvignon",
    "presentacion": "750 ml",
    "precio": 80000,
-   "alcohol": "",
+   "alcohol": "13,5%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/66.jpg"
@@ -741,7 +741,7 @@
    "producto": "Casillero del Diablo Carmenere",
    "presentacion": "750 ml",
    "precio": 80000,
-   "alcohol": "",
+   "alcohol": "13,5%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/67.jpg"
@@ -752,7 +752,7 @@
    "producto": "Casillero del Diablo Malbec",
    "presentacion": "750 ml",
    "precio": 80000,
-   "alcohol": "",
+   "alcohol": "13,5%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/68.jpg"
@@ -763,7 +763,7 @@
    "producto": "Casillero del Diablo Merlot",
    "presentacion": "750 ml",
    "precio": 80000,
-   "alcohol": "",
+   "alcohol": "13,5%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/69.jpg"
@@ -774,7 +774,7 @@
    "producto": "Casillero del Diablo Sauvignon Blanc",
    "presentacion": "750 ml",
    "precio": 80000,
-   "alcohol": "",
+   "alcohol": "13%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/70.jpg"
@@ -785,7 +785,7 @@
    "producto": "Gato Negro Cabernet Sauvignon",
    "presentacion": "750 ml",
    "precio": 53000,
-   "alcohol": "",
+   "alcohol": "13,5%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/71.jpg"
@@ -796,7 +796,7 @@
    "producto": "Gato Negro Merlot",
    "presentacion": "750 ml",
    "precio": 42000,
-   "alcohol": "",
+   "alcohol": "13,5%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/72.jpg"
@@ -807,7 +807,7 @@
    "producto": "Gato Negro Carmenere",
    "presentacion": "750 ml",
    "precio": 53000,
-   "alcohol": "",
+   "alcohol": "13,5%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/73.jpg"
@@ -818,7 +818,7 @@
    "producto": "Gato Negro Malbec",
    "presentacion": "750 ml",
    "precio": 53000,
-   "alcohol": "",
+   "alcohol": "13,5%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/74.jpg"
@@ -829,7 +829,7 @@
    "producto": "Gato Negro Semi-sweet Red",
    "presentacion": "750 ml",
    "precio": 49000,
-   "alcohol": "",
+   "alcohol": "12%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/75.jpg"
@@ -840,7 +840,7 @@
    "producto": "Gato Negro Tinto Dulce",
    "presentacion": "750 ml",
    "precio": 37000,
-   "alcohol": "",
+   "alcohol": "9%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/76.jpg"
@@ -851,7 +851,7 @@
    "producto": "Gato Negro Blanco Dulce",
    "presentacion": "750 ml",
    "precio": 37000,
-   "alcohol": "",
+   "alcohol": "8%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/77.jpg"
@@ -862,7 +862,7 @@
    "producto": "Gato Negro Rosé Dulce",
    "presentacion": "750 ml",
    "precio": 37000,
-   "alcohol": "",
+   "alcohol": "8%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/78.jpg"
@@ -873,7 +873,7 @@
    "producto": "Gato Negro Rosé",
    "presentacion": "750 ml",
    "precio": 53000,
-   "alcohol": "",
+   "alcohol": "12,5%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/79.jpg"
@@ -884,7 +884,7 @@
    "producto": "Finca Las Moras",
    "presentacion": "750 ml",
    "precio": 46000,
-   "alcohol": "",
+   "alcohol": "13,5%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/80.jpg"
@@ -895,7 +895,7 @@
    "producto": "Frontera Cabernet Sauvignon",
    "presentacion": "750 ml",
    "precio": 41000,
-   "alcohol": "",
+   "alcohol": "13%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/81.jpg"
@@ -906,7 +906,7 @@
    "producto": "Frontera Carmenere",
    "presentacion": "750 ml",
    "precio": 41000,
-   "alcohol": "",
+   "alcohol": "13%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/82.jpg"
@@ -917,7 +917,7 @@
    "producto": "Frontera Malbec",
    "presentacion": "750 ml",
    "precio": 41000,
-   "alcohol": "",
+   "alcohol": "13%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/83.jpg"
@@ -928,7 +928,7 @@
    "producto": "Frontera Merlot",
    "presentacion": "750 ml",
    "precio": 41000,
-   "alcohol": "",
+   "alcohol": "13%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/84.jpg"
@@ -939,7 +939,7 @@
    "producto": "Frontera Sauvignon Blanc",
    "presentacion": "750 ml",
    "precio": 41000,
-   "alcohol": "",
+   "alcohol": "12%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/85.jpg"
@@ -950,7 +950,7 @@
    "producto": "Frontera Pedro Jiménez",
    "presentacion": "750 ml",
    "precio": 45000,
-   "alcohol": "",
+   "alcohol": "12,5%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/86.jpg"
@@ -972,7 +972,7 @@
    "producto": "Kaufmann",
    "presentacion": "Caja x 24 · 310 ml",
    "precio": 39000,
-   "alcohol": "",
+   "alcohol": "4,2%",
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/88.jpg"
