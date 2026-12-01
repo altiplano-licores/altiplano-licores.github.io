@@ -1,0 +1,788 @@
+{
+ "actualizado": "2026-11-30",
+ "moneda": "COP, IVA incluido",
+ "whatsapp": "+57 333 402 5445",
+ "pagina": "https://altiplano-licores.github.io",
+ "productos": [
+  {
+   "numero": 1,
+   "categoria": "Whisky",
+   "producto": "Buchanan's Special Reserve 18 años",
+   "presentacion": "750 ml",
+   "precio": 350000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/01.jpg"
+  },
+  {
+   "numero": 2,
+   "categoria": "Whisky",
+   "producto": "Buchanan's Master",
+   "presentacion": "750 ml",
+   "precio": 183000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/02.jpg"
+  },
+  {
+   "numero": 3,
+   "categoria": "Whisky",
+   "producto": "Buchanan's Deluxe 12 años",
+   "presentacion": "750 ml",
+   "precio": 157000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/03.jpg"
+  },
+  {
+   "numero": 4,
+   "categoria": "Whisky",
+   "producto": "Buchanan's Deluxe 12 años",
+   "presentacion": "1 L",
+   "precio": 199000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/04.jpg"
+  },
+  {
+   "numero": 5,
+   "categoria": "Whisky",
+   "producto": "Buchanan's Pineapple",
+   "presentacion": "750 ml",
+   "precio": 120000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/05.jpg"
+  },
+  {
+   "numero": 6,
+   "categoria": "Whisky",
+   "producto": "Chivas Regal 18 Gold",
+   "presentacion": "700 ml",
+   "precio": 346000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/06.jpg"
+  },
+  {
+   "numero": 7,
+   "categoria": "Whisky",
+   "producto": "Chivas Regal Extra 13",
+   "presentacion": "700 ml",
+   "precio": 159000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/07.jpg"
+  },
+  {
+   "numero": 8,
+   "categoria": "Whisky",
+   "producto": "The Glenlivet",
+   "presentacion": "700 ml",
+   "precio": 178000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/08.jpg"
+  },
+  {
+   "numero": 9,
+   "categoria": "Whisky",
+   "producto": "The Macallan 12 años",
+   "presentacion": "700 ml",
+   "precio": 396000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/09.jpg"
+  },
+  {
+   "numero": 10,
+   "categoria": "Whisky",
+   "producto": "Jack Daniel's Old No. 7",
+   "presentacion": "700 ml",
+   "precio": 120000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/10.jpg"
+  },
+  {
+   "numero": 11,
+   "categoria": "Whisky",
+   "producto": "Jack Daniel's Apple",
+   "presentacion": "700 ml",
+   "precio": 120000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/11.jpg"
+  },
+  {
+   "numero": 12,
+   "categoria": "Whisky",
+   "producto": "Jack Daniel's Honey",
+   "presentacion": "700 ml",
+   "precio": 120000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/12.jpg"
+  },
+  {
+   "numero": 13,
+   "categoria": "Whisky",
+   "producto": "Jack Daniel's Fire",
+   "presentacion": "700 ml",
+   "precio": 120000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/13.jpg"
+  },
+  {
+   "numero": 14,
+   "categoria": "Whisky",
+   "producto": "Johnnie Walker Red Label",
+   "presentacion": "1 L",
+   "precio": 85000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/14.jpg"
+  },
+  {
+   "numero": 15,
+   "categoria": "Whisky",
+   "producto": "Johnnie Walker Red Label",
+   "presentacion": "700 ml",
+   "precio": 70000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/15.jpg"
+  },
+  {
+   "numero": 16,
+   "categoria": "Whisky",
+   "producto": "Grant's (rojo)",
+   "presentacion": "1 L",
+   "precio": 100000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/16.jpg"
+  },
+  {
+   "numero": 17,
+   "categoria": "Tequila",
+   "producto": "1800 Reposado",
+   "presentacion": "750 ml",
+   "precio": 220000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/17.jpg"
+  },
+  {
+   "numero": 18,
+   "categoria": "Tequila",
+   "producto": "Don Julio 70 (tapa negra)",
+   "presentacion": "700 ml",
+   "precio": 400000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/18.jpg"
+  },
+  {
+   "numero": 19,
+   "categoria": "Tequila",
+   "producto": "Don Julio Reposado",
+   "presentacion": "700 ml",
+   "precio": 292000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/19.jpg"
+  },
+  {
+   "numero": 20,
+   "categoria": "Tequila",
+   "producto": "Don Julio Blanco",
+   "presentacion": "375 ml",
+   "precio": 130000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/20.jpg"
+  },
+  {
+   "numero": 21,
+   "categoria": "Tequila",
+   "producto": "Herradura",
+   "presentacion": "700 ml",
+   "precio": 183000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/21.jpg"
+  },
+  {
+   "numero": 22,
+   "categoria": "Tequila",
+   "producto": "Patrón Reposado",
+   "presentacion": "700 ml",
+   "precio": 264000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/22.jpg"
+  },
+  {
+   "numero": 23,
+   "categoria": "Tequila",
+   "producto": "José Cuervo Tradicional Reposado",
+   "presentacion": "750 ml",
+   "precio": 108000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/23.jpg"
+  },
+  {
+   "numero": 24,
+   "categoria": "Tequila",
+   "producto": "El Jimador Cristalino",
+   "presentacion": "700 ml",
+   "precio": 190000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/24.jpg"
+  },
+  {
+   "numero": 25,
+   "categoria": "Tequila",
+   "producto": "El Jimador Reposado",
+   "presentacion": "700 ml",
+   "precio": 105000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/25.jpg"
+  },
+  {
+   "numero": 26,
+   "categoria": "Tequila",
+   "producto": "Olmeca Silver",
+   "presentacion": "700 ml",
+   "precio": 100000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/26.jpg"
+  },
+  {
+   "numero": 27,
+   "categoria": "Ron",
+   "producto": "Ron Viejo de Caldas Oscuro (con lata)",
+   "presentacion": "700 ml",
+   "precio": 53000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/27.jpg"
+  },
+  {
+   "numero": 28,
+   "categoria": "Ron",
+   "producto": "Ron Viejo de Caldas Tradicional",
+   "presentacion": "750 ml",
+   "precio": 56000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/28.jpg"
+  },
+  {
+   "numero": 29,
+   "categoria": "Ron",
+   "producto": "Ron Viejo de Caldas Esencial (sin estuche)",
+   "presentacion": "750 ml",
+   "precio": 43000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/29.jpg"
+  },
+  {
+   "numero": 30,
+   "categoria": "Ron",
+   "producto": "Bacardí Añejo",
+   "presentacion": "700 ml",
+   "precio": 58000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/30.jpg"
+  },
+  {
+   "numero": 31,
+   "categoria": "Ron",
+   "producto": "Bacardí Carta Blanca",
+   "presentacion": "700 ml",
+   "precio": 58000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/31.jpg"
+  },
+  {
+   "numero": 32,
+   "categoria": "Ron",
+   "producto": "Bacardí Mandarina",
+   "presentacion": "700 ml",
+   "precio": 55000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/32.jpg"
+  },
+  {
+   "numero": 33,
+   "categoria": "Ron",
+   "producto": "Bacardí Limón",
+   "presentacion": "700 ml",
+   "precio": 45000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/33.jpg"
+  },
+  {
+   "numero": 34,
+   "categoria": "Ron",
+   "producto": "Bacardí Bahama",
+   "presentacion": "750 ml",
+   "precio": 55000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/34.jpg"
+  },
+  {
+   "numero": 35,
+   "categoria": "Ron",
+   "producto": "Bacardí Hurricane",
+   "presentacion": "750 ml",
+   "precio": 55000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/35.jpg"
+  },
+  {
+   "numero": 36,
+   "categoria": "Ron",
+   "producto": "Bacardí Zombie",
+   "presentacion": "750 ml",
+   "precio": 55000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/36.jpg"
+  },
+  {
+   "numero": 37,
+   "categoria": "Ron",
+   "producto": "Bacardí Mojito",
+   "presentacion": "750 ml",
+   "precio": 55000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/37.jpg"
+  },
+  {
+   "numero": 38,
+   "categoria": "Vodka",
+   "producto": "Absolut Vodka",
+   "presentacion": "700 ml",
+   "precio": 83000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/38.jpg"
+  },
+  {
+   "numero": 39,
+   "categoria": "Vodka",
+   "producto": "Absolut Vodka",
+   "presentacion": "350 ml",
+   "precio": 59000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/39.jpg"
+  },
+  {
+   "numero": 40,
+   "categoria": "Vodka",
+   "producto": "Skyy Vodka (con estuche)",
+   "presentacion": "750 ml",
+   "precio": 96000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/40.jpg"
+  },
+  {
+   "numero": 41,
+   "categoria": "Vodka",
+   "producto": "Smirnoff Tamarindo",
+   "presentacion": "750 ml",
+   "precio": 51000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/41.jpg"
+  },
+  {
+   "numero": 47,
+   "categoria": "Aguardiente",
+   "producto": "Néctar Rojo",
+   "presentacion": "2 L",
+   "precio": 114000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/47.jpg"
+  },
+  {
+   "numero": 48,
+   "categoria": "Aguardiente",
+   "producto": "Néctar Verde",
+   "presentacion": "2 L",
+   "precio": 115000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/48.jpg"
+  },
+  {
+   "numero": 49,
+   "categoria": "Aguardiente",
+   "producto": "Néctar Verde",
+   "presentacion": "750 ml",
+   "precio": 43000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/49.jpg"
+  },
+  {
+   "numero": 50,
+   "categoria": "Aguardiente",
+   "producto": "Antioqueño Azul",
+   "presentacion": "2 L",
+   "precio": 151000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/50.jpg"
+  },
+  {
+   "numero": 51,
+   "categoria": "Aguardiente",
+   "producto": "Antioqueño Azul",
+   "presentacion": "1 L",
+   "precio": 74000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/51.jpg"
+  },
+  {
+   "numero": 52,
+   "categoria": "Aguardiente",
+   "producto": "Antioqueño Azul",
+   "presentacion": "750 ml",
+   "precio": 54000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/52.jpg"
+  },
+  {
+   "numero": 53,
+   "categoria": "Aguardiente",
+   "producto": "Antioqueño Azul (media)",
+   "presentacion": "375 ml",
+   "precio": 32000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/53.jpg"
+  },
+  {
+   "numero": 54,
+   "categoria": "Aguardiente",
+   "producto": "Antioqueño Verde (garrafa)",
+   "presentacion": "1,75 L",
+   "precio": 102000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/54.jpg"
+  },
+  {
+   "numero": 55,
+   "categoria": "Aguardiente",
+   "producto": "Antioqueño Verde",
+   "presentacion": "1 L",
+   "precio": 65000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/55.jpg"
+  },
+  {
+   "numero": 56,
+   "categoria": "Aguardiente",
+   "producto": "Antioqueño Verde",
+   "presentacion": "750 ml",
+   "precio": 54000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/56.jpg"
+  },
+  {
+   "numero": 57,
+   "categoria": "Aguardiente",
+   "producto": "Antioqueño Verde (media)",
+   "presentacion": "375 ml",
+   "precio": 30000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/57.jpg"
+  },
+  {
+   "numero": 58,
+   "categoria": "Aguardiente",
+   "producto": "Amarillo de Manzanares",
+   "presentacion": "1,5 L",
+   "precio": 105000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/58.jpg"
+  },
+  {
+   "numero": 59,
+   "categoria": "Aguardiente",
+   "producto": "Amarillo de Manzanares",
+   "presentacion": "1 L",
+   "precio": 71000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/59.jpg"
+  },
+  {
+   "numero": 60,
+   "categoria": "Aguardiente",
+   "producto": "Amarillo de Manzanares",
+   "presentacion": "750 ml",
+   "precio": 52000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/60.jpg"
+  },
+  {
+   "numero": 62,
+   "categoria": "Aguardiente",
+   "producto": "Aguardiente Real",
+   "presentacion": "750 ml",
+   "precio": 36000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/62.jpg",
+   "promo": "1 botella $36.000 · 2 botellas $54.000 (2ª a mitad)",
+   "precio_2": 54000
+  },
+  {
+   "numero": 63,
+   "categoria": "Aguardiente",
+   "producto": "Aguardiente Real (media)",
+   "presentacion": "375 ml",
+   "precio": 20000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/63.jpg",
+   "promo": "1 botella $20.000 · 2 botellas $30.000 (2ª a mitad)",
+   "precio_2": 30000
+  },
+  {
+   "numero": 42,
+   "categoria": "Licores y cremas",
+   "producto": "Jägermeister",
+   "presentacion": "750 ml",
+   "precio": 119000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/42.jpg"
+  },
+  {
+   "numero": 43,
+   "categoria": "Licores y cremas",
+   "producto": "Jägermeister",
+   "presentacion": "375 ml",
+   "precio": 78000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/43.jpg"
+  },
+  {
+   "numero": 44,
+   "categoria": "Licores y cremas",
+   "producto": "Baileys",
+   "presentacion": "1 L",
+   "precio": 108000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/44.jpg"
+  },
+  {
+   "numero": 45,
+   "categoria": "Licores y cremas",
+   "producto": "Baileys",
+   "presentacion": "700 ml",
+   "precio": 81000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/45.jpg"
+  },
+  {
+   "numero": 46,
+   "categoria": "Licores y cremas",
+   "producto": "Baileys",
+   "presentacion": "375 ml",
+   "precio": 50000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/46.jpg"
+  },
+  {
+   "numero": 64,
+   "categoria": "Vino",
+   "producto": "JP. Chenet Rosé",
+   "presentacion": "750 ml",
+   "precio": 66000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/64.jpg"
+  },
+  {
+   "numero": 65,
+   "categoria": "Vino",
+   "producto": "JP. Chenet Blanco",
+   "presentacion": "750 ml",
+   "precio": 66000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/65.jpg"
+  },
+  {
+   "numero": 66,
+   "categoria": "Vino",
+   "producto": "Casillero del Diablo Cabernet Sauvignon",
+   "presentacion": "750 ml",
+   "precio": 80000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/66.jpg"
+  },
+  {
+   "numero": 67,
+   "categoria": "Vino",
+   "producto": "Casillero del Diablo Carmenere",
+   "presentacion": "750 ml",
+   "precio": 80000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/67.jpg"
+  },
+  {
+   "numero": 68,
+   "categoria": "Vino",
+   "producto": "Casillero del Diablo Malbec",
+   "presentacion": "750 ml",
+   "precio": 80000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/68.jpg"
+  },
+  {
+   "numero": 69,
+   "categoria": "Vino",
+   "producto": "Casillero del Diablo Merlot",
+   "presentacion": "750 ml",
+   "precio": 80000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/69.jpg"
+  },
+  {
+   "numero": 70,
+   "categoria": "Vino",
+   "producto": "Casillero del Diablo Sauvignon Blanc",
+   "presentacion": "750 ml",
+   "precio": 80000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/70.jpg"
+  },
+  {
+   "numero": 71,
+   "categoria": "Vino",
+   "producto": "Gato Negro Cabernet Sauvignon",
+   "presentacion": "750 ml",
+   "precio": 53000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/71.jpg"
+  },
+  {
+   "numero": 72,
+   "categoria": "Vino",
+   "producto": "Gato Negro Merlot",
+   "presentacion": "750 ml",
+   "precio": 42000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/72.jpg"
+  },
+  {
+   "numero": 73,
+   "categoria": "Vino",
+   "producto": "Gato Negro Carmenere",
+   "presentacion": "750 ml",
+   "precio": 53000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/73.jpg"
+  },
+  {
+   "numero": 74,
+   "categoria": "Vino",
+   "producto": "Gato Negro Malbec",
+   "presentacion": "750 ml",
+   "precio": 53000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/74.jpg"
+  },
+  {
+   "numero": 75,
+   "categoria": "Vino",
+   "producto": "Gato Negro Semi-sweet Red",
+   "presentacion": "750 ml",
+   "precio": 49000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/75.jpg"
+  },
+  {
+   "numero": 76,
+   "categoria": "Vino",
+   "producto": "Gato Negro Tinto Dulce",
+   "presentacion": "750 ml",
+   "precio": 37000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/76.jpg"
+  },
+  {
+   "numero": 77,
+   "categoria": "Vino",
+   "producto": "Gato Negro Blanco Dulce",
+   "presentacion": "750 ml",
+   "precio": 37000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/77.jpg"
+  },
+  {
+   "numero": 78,
+   "categoria": "Vino",
+   "producto": "Gato Negro Rosé Dulce",
+   "presentacion": "750 ml",
+   "precio": 37000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/78.jpg"
+  },
+  {
+   "numero": 79,
+   "categoria": "Vino",
+   "producto": "Gato Negro Rosé",
+   "presentacion": "750 ml",
+   "precio": 53000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/79.jpg"
+  },
+  {
+   "numero": 80,
+   "categoria": "Vino",
+   "producto": "Finca Las Moras",
+   "presentacion": "750 ml",
+   "precio": 46000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/80.jpg"
+  },
+  {
+   "numero": 81,
+   "categoria": "Vino",
+   "producto": "Frontera Cabernet Sauvignon",
+   "presentacion": "750 ml",
+   "precio": 41000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/81.jpg"
+  },
+  {
+   "numero": 82,
+   "categoria": "Vino",
+   "producto": "Frontera Carmenere",
+   "presentacion": "750 ml",
+   "precio": 41000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/82.jpg"
+  },
+  {
+   "numero": 83,
+   "categoria": "Vino",
+   "producto": "Frontera Malbec",
+   "presentacion": "750 ml",
+   "precio": 41000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/83.jpg"
+  },
+  {
+   "numero": 84,
+   "categoria": "Vino",
+   "producto": "Frontera Merlot",
+   "presentacion": "750 ml",
+   "precio": 41000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/84.jpg"
+  },
+  {
+   "numero": 85,
+   "categoria": "Vino",
+   "producto": "Frontera Sauvignon Blanc",
+   "presentacion": "750 ml",
+   "precio": 41000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/85.jpg"
+  },
+  {
+   "numero": 86,
+   "categoria": "Vino",
+   "producto": "Frontera Pedro Jiménez",
+   "presentacion": "750 ml",
+   "precio": 45000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/86.jpg"
+  },
+  {
+   "numero": 87,
+   "categoria": "Cerveza",
+   "producto": "Águila",
+   "presentacion": "Caja x 24 · 330 ml",
+   "precio": 84000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/87.jpg"
+  },
+  {
+   "numero": 88,
+   "categoria": "Cerveza",
+   "producto": "Kaufmann",
+   "presentacion": "Caja x 24 · 310 ml",
+   "precio": 39000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/88.jpg"
+  },
+  {
+   "numero": 89,
+   "categoria": "Cerveza",
+   "producto": "Coronita",
+   "presentacion": "Caja x 24 · 210 ml",
+   "precio": 80000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/89.jpg"
+  },
+  {
+   "numero": 90,
+   "categoria": "Cerveza",
+   "producto": "Corona",
+   "presentacion": "Caja x 24 · 269 ml",
+   "precio": 84000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/90.jpg"
+  },
+  {
+   "numero": 91,
+   "categoria": "Cerveza",
+   "producto": "Redd's",
+   "presentacion": "Caja x 24 · 269 ml",
+   "precio": 81000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/91.jpg"
+  },
+  {
+   "numero": 92,
+   "categoria": "Cerveza",
+   "producto": "Club Colombia Verde",
+   "presentacion": "Caja x 24 · 330 ml",
+   "precio": 85000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/92.jpg"
+  },
+  {
+   "numero": 93,
+   "categoria": "Cerveza",
+   "producto": "Club Colombia Dorada",
+   "presentacion": "Caja x 24 · 330 ml",
+   "precio": 88000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/93.jpg"
+  },
+  {
+   "numero": 94,
+   "categoria": "Cerveza",
+   "producto": "Club Colombia Roja",
+   "presentacion": "Caja x 24 · 330 ml",
+   "precio": 89000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/94.jpg"
+  },
+  {
+   "numero": 95,
+   "categoria": "Cerveza",
+   "producto": "Póker",
+   "presentacion": "Caja x 24 · 330 ml",
+   "precio": 84000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/95.jpg"
+  },
+  {
+   "numero": 96,
+   "categoria": "Cerveza",
+   "producto": "Póker",
+   "presentacion": "Caja x 24 · 473 ml",
+   "precio": 100000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/96.jpg"
+  },
+  {
+   "numero": 97,
+   "categoria": "Cerveza",
+   "producto": "Budweiser",
+   "presentacion": "Caja x 24 · 269 ml",
+   "precio": 66000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/97.jpg"
+  },
+  {
+   "numero": 98,
+   "categoria": "Cerveza",
+   "producto": "Heineken",
+   "presentacion": "Caja x 24 · 269 ml",
+   "precio": 68000,
+   "foto": "https://altiplano-licores.github.io/ig/fotos/98.jpg"
+  }
+ ]
+}
