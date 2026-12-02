@@ -430,7 +430,7 @@
    "presentacion": "750 ml",
    "precio": 43000,
    "alcohol": "29%",
-   "edicion_limitada": "Algunas botellas vienen en estuche de edición limitada, hasta agotar existencias. Si lo quieres con estuche, escríbelo en las notas del pedido y te confirmamos por WhatsApp.",
+   "edicion_limitada": "Hay unidades limitadas con estuche, hasta agotar existencias; después se venden sin estuche. Si lo quieres con estuche, escríbelo en las notas del pedido y te confirmamos por WhatsApp.",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/29.jpg"
   },
@@ -551,7 +551,7 @@
    "presentacion": "750 ml",
    "precio": 96000,
    "alcohol": "40%",
-   "edicion_limitada": "El estuche es de edición limitada: hay pocas unidades y está sujeto a disponibilidad. Te confirmamos por WhatsApp si tu botella viene con estuche.",
+   "edicion_limitada": "Hay unidades limitadas con estuche, hasta agotar existencias; después se venden sin estuche. Si lo quieres con estuche, escríbelo en las notas del pedido y te confirmamos por WhatsApp.",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/40.jpg"
   },
