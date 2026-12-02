@@ -1,6 +1,9 @@
 numero,categoria,producto,presentacion,precio,precio_2,promo,alcohol,edicion_limitada,disponibilidad,foto
 1,Whisky,Buchanan's Special Reserve 18 años,750 ml,350000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/01.jpg
 2,Whisky,Buchanan's Master,750 ml,183000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/02.jpg
+107,Whisky,Buchanan's Master,1 L,254000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/107.jpg
+106,Whisky,Buchanan's Malts Edition,750 ml,268000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/106.jpg
+108,Whisky,Buchanan's Two Souls,750 ml,197000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/108.jpg
 3,Whisky,Buchanan's Deluxe 12 años,750 ml,157000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/03.jpg
 4,Whisky,Buchanan's Deluxe 12 años,1 L,199000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/04.jpg
 5,Whisky,Buchanan's Pineapple,750 ml,120000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/05.jpg
@@ -12,10 +15,15 @@ numero,categoria,producto,presentacion,precio,precio_2,promo,alcohol,edicion_lim
 11,Whisky,Jack Daniel's Apple,700 ml,120000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/11.jpg
 12,Whisky,Jack Daniel's Honey,700 ml,120000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/12.jpg
 13,Whisky,Jack Daniel's Fire,700 ml,120000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/13.jpg
+101,Whisky,Johnnie Walker Blue Label,750 ml,1148000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/101.jpg
+102,Whisky,Johnnie Walker Gold Label Reserve,750 ml,262000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/102.jpg
+103,Whisky,Johnnie Walker Black Label,1 L,201000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/103.jpg
+104,Whisky,Johnnie Walker Black Label,700 ml,159000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/104.jpg
 14,Whisky,Johnnie Walker Red Label,1 L,85000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/14.jpg
 15,Whisky,Johnnie Walker Red Label,700 ml,70000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/15.jpg
 16,Whisky,Grant's (rojo),1 L,100000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/16.jpg
 17,Tequila,1800 Reposado,750 ml,220000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/17.jpg
+109,Tequila,Don Julio Ceniza Añejo,700 ml,408000,,,,,Disponible,https://altiplano-licores.github.io/ig/fotos/109.jpg
 18,Tequila,Don Julio 70 (tapa negra),700 ml,400000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/18.jpg
 19,Tequila,Don Julio Reposado,700 ml,292000,,,38%,,Disponible,https://altiplano-licores.github.io/ig/fotos/19.jpg
 20,Tequila,Don Julio Blanco,375 ml,130000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/20.jpg
@@ -25,6 +33,7 @@ numero,categoria,producto,presentacion,precio,precio_2,promo,alcohol,edicion_lim
 24,Tequila,El Jimador Cristalino,700 ml,190000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/24.jpg
 25,Tequila,El Jimador Reposado,700 ml,105000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/25.jpg
 26,Tequila,Olmeca Silver,700 ml,100000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/26.jpg
+105,Ron,Ron Zacapa Centenario XO,700 ml,771000,,,40%,,Disponible,https://altiplano-licores.github.io/ig/fotos/105.jpg
 27,Ron,Ron Viejo de Caldas Oscuro,700 ml,53000,,,35%,La lata es de edición limitada: hay pocas unidades y está sujeta a disponibilidad. Te confirmamos por WhatsApp si tu botella viene con lata.,Disponible,https://altiplano-licores.github.io/ig/fotos/27.jpg
 28,Ron,Ron Viejo de Caldas Tradicional,750 ml,56000,,,35%,,Disponible,https://altiplano-licores.github.io/ig/fotos/28.jpg
 29,Ron,Ron Viejo de Caldas Esencial,750 ml,43000,,,29%,"Algunas botellas vienen en estuche de edición limitada, hasta agotar existencias. Si lo quieres con estuche, escríbelo en las notas del pedido y te confirmamos por WhatsApp.",Disponible,https://altiplano-licores.github.io/ig/fotos/29.jpg
@@ -90,6 +99,7 @@ numero,categoria,producto,presentacion,precio,precio_2,promo,alcohol,edicion_lim
 89,Cerveza,Coronita,Caja x 24 · 210 ml,80000,,,"4,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/89.jpg
 90,Cerveza,Corona,Caja x 24 · 269 ml,84000,,,"4,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/90.jpg
 91,Cerveza,Redd's,Caja x 24 · 269 ml,81000,,,"4,5%",,Disponible,https://altiplano-licores.github.io/ig/fotos/91.jpg
+100,Cerveza,Redd's Rosé,Caja x 24 · 269 ml,81000,,,5%,,Disponible,https://altiplano-licores.github.io/ig/fotos/100.jpg
 92,Cerveza,Club Colombia Trigo,Caja x 24 · 330 ml,85000,,,"4,9%",,Disponible,https://altiplano-licores.github.io/ig/fotos/92.jpg
 93,Cerveza,Club Colombia Dorada,Caja x 24 · 330 ml,88000,,,"4,7%",,Disponible,https://altiplano-licores.github.io/ig/fotos/93.jpg
 94,Cerveza,Club Colombia Roja,Caja x 24 · 330 ml,89000,,,"4,7%",,Disponible,https://altiplano-licores.github.io/ig/fotos/94.jpg

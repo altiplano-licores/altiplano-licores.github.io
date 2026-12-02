@@ -28,6 +28,39 @@
    "foto": "https://altiplano-licores.github.io/ig/fotos/02.jpg"
   },
   {
+   "numero": 107,
+   "categoria": "Whisky",
+   "producto": "Buchanan's Master",
+   "presentacion": "1 L",
+   "precio": 254000,
+   "alcohol": "40%",
+   "edicion_limitada": "",
+   "disponibilidad": "Disponible",
+   "foto": "https://altiplano-licores.github.io/ig/fotos/107.jpg"
+  },
+  {
+   "numero": 106,
+   "categoria": "Whisky",
+   "producto": "Buchanan's Malts Edition",
+   "presentacion": "750 ml",
+   "precio": 268000,
+   "alcohol": "40%",
+   "edicion_limitada": "",
+   "disponibilidad": "Disponible",
+   "foto": "https://altiplano-licores.github.io/ig/fotos/106.jpg"
+  },
+  {
+   "numero": 108,
+   "categoria": "Whisky",
+   "producto": "Buchanan's Two Souls",
+   "presentacion": "750 ml",
+   "precio": 197000,
+   "alcohol": "40%",
+   "edicion_limitada": "",
+   "disponibilidad": "Disponible",
+   "foto": "https://altiplano-licores.github.io/ig/fotos/108.jpg"
+  },
+  {
    "numero": 3,
    "categoria": "Whisky",
    "producto": "Buchanan's Deluxe 12 años",
@@ -149,6 +182,50 @@
    "foto": "https://altiplano-licores.github.io/ig/fotos/13.jpg"
   },
   {
+   "numero": 101,
+   "categoria": "Whisky",
+   "producto": "Johnnie Walker Blue Label",
+   "presentacion": "750 ml",
+   "precio": 1148000,
+   "alcohol": "40%",
+   "edicion_limitada": "",
+   "disponibilidad": "Disponible",
+   "foto": "https://altiplano-licores.github.io/ig/fotos/101.jpg"
+  },
+  {
+   "numero": 102,
+   "categoria": "Whisky",
+   "producto": "Johnnie Walker Gold Label Reserve",
+   "presentacion": "750 ml",
+   "precio": 262000,
+   "alcohol": "40%",
+   "edicion_limitada": "",
+   "disponibilidad": "Disponible",
+   "foto": "https://altiplano-licores.github.io/ig/fotos/102.jpg"
+  },
+  {
+   "numero": 103,
+   "categoria": "Whisky",
+   "producto": "Johnnie Walker Black Label",
+   "presentacion": "1 L",
+   "precio": 201000,
+   "alcohol": "40%",
+   "edicion_limitada": "",
+   "disponibilidad": "Disponible",
+   "foto": "https://altiplano-licores.github.io/ig/fotos/103.jpg"
+  },
+  {
+   "numero": 104,
+   "categoria": "Whisky",
+   "producto": "Johnnie Walker Black Label",
+   "presentacion": "700 ml",
+   "precio": 159000,
+   "alcohol": "40%",
+   "edicion_limitada": "",
+   "disponibilidad": "Disponible",
+   "foto": "https://altiplano-licores.github.io/ig/fotos/104.jpg"
+  },
+  {
    "numero": 14,
    "categoria": "Whisky",
    "producto": "Johnnie Walker Red Label",
@@ -191,6 +268,17 @@
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/17.jpg"
+  },
+  {
+   "numero": 109,
+   "categoria": "Tequila",
+   "producto": "Don Julio Ceniza Añejo",
+   "presentacion": "700 ml",
+   "precio": 408000,
+   "alcohol": "",
+   "edicion_limitada": "",
+   "disponibilidad": "Disponible",
+   "foto": "https://altiplano-licores.github.io/ig/fotos/109.jpg"
   },
   {
    "numero": 18,
@@ -290,6 +378,17 @@
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/26.jpg"
+  },
+  {
+   "numero": 105,
+   "categoria": "Ron",
+   "producto": "Ron Zacapa Centenario XO",
+   "presentacion": "700 ml",
+   "precio": 771000,
+   "alcohol": "40%",
+   "edicion_limitada": "",
+   "disponibilidad": "Disponible",
+   "foto": "https://altiplano-licores.github.io/ig/fotos/105.jpg"
   },
   {
    "numero": 27,
@@ -1009,6 +1108,17 @@
    "edicion_limitada": "",
    "disponibilidad": "Disponible",
    "foto": "https://altiplano-licores.github.io/ig/fotos/91.jpg"
+  },
+  {
+   "numero": 100,
+   "categoria": "Cerveza",
+   "producto": "Redd's Rosé",
+   "presentacion": "Caja x 24 · 269 ml",
+   "precio": 81000,
+   "alcohol": "5%",
+   "edicion_limitada": "",
+   "disponibilidad": "Disponible",
+   "foto": "https://altiplano-licores.github.io/ig/fotos/100.jpg"
   },
   {
    "numero": 92,
